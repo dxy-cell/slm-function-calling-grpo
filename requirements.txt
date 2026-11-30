@@ -1,0 +1,16 @@
+# 核心低显存训练与后训练框架
+unsloth>=2025.3.0
+trl>=0.15.0
+transformers>=4.51.0
+datasets>=3.0.0
+accelerate>=1.0.0
+peft>=0.14.0
+bitsandbytes>=0.45.0
+huggingface_hub>=0.28.0
+
+# 推理压测与工具依赖
+openai>=1.60.0
+tqdm>=4.66.0
+
+# 可选：若从魔搭社区下载国内镜像数据集，取消下方注释
+# modelscope>=1.22.0

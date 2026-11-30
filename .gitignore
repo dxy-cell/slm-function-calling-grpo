@@ -1,0 +1,22 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.egg-info/
+
+# 模型权重、GGUF 与训练断点（体积过大，不可上传）
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+outputs/**/checkpoint-*/
+outputs/**/final_lora/
+outputs/**/merged_16bit/
+outputs/**/gguf_*/
+
+# 数据集与大体积错例日志
+data/raw/
+data/processed/
+outputs/**/error_cases*.jsonl

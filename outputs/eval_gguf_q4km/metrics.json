@@ -1,0 +1,8 @@
+{
+  "total_samples": 550,
+  "exact_match_pct": 76.36,
+  "function_name_f1_pct": 98.28,
+  "arg_exact_match_given_fn_pct": 81.7,
+  "json_format_error_pct": 0.18,
+  "neg_rejection_acc_pct": 98.0
+}
